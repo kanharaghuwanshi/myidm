@@ -8,6 +8,8 @@
   <a href="https://myidm.vercel.app">Website</a>
 </p>
 
+<p align="center"><img src="website/assets/screens/main-light.webp" width="820" alt="MyIDM main window"></p>
+
 This repository holds the **releases** (Windows installer and portable zip) and the **website** of MyIDM.
 The source code lives in two repositories:
 
