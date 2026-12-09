@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MyIDM — fast, free download manager for Windows</title>
+  <meta name="description" content="MyIDM is a free, open-source download manager for Windows: multi-connection downloads with crash-safe resume, Chrome/Edge capture, HLS/DASH video, yt-dlp, torrents, scheduler and phone control.">
+  <meta name="theme-color" content="#065f46">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+  <meta property="og:title" content="MyIDM — fast, free download manager for Windows">
+  <meta property="og:description" content="Multi-connection downloads, browser capture, video grabber, torrents and more. Free and open source.">
+  <meta property="og:image" content="/assets/og.png">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top"><img src="/assets/logo.svg" alt="" width="32" height="32"> MyIDM</a>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#install">Install</a>
+      <a href="#extension">Browser extension</a>
+      <a href="#faq">FAQ</a>
+      <a href="https://github.com/kanharaghuwanshi/myidm">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-text">
+        <p class="eyebrow">Free &amp; open source · Windows 10 / 11</p>
+        <h1>Downloads that finish.<br><span class="grad">Fast, resumable, everywhere.</span></h1>
+        <p class="lead">MyIDM splits every file into many connections, survives crashes and lost networks, catches downloads from
+          Chrome and Edge, grabs streaming video, handles torrents — and lets you control it all from your phone.</p>
+        <div class="cta">
+          <a class="btn primary" id="dl-main" href="https://github.com/kanharaghuwanshi/myidm/releases/download/v1.11.3-myidm.1/MyIDM_1.11.3-myidm.1_windows_x64.exe">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4.5-4.5M12 14 7.5 9.5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Download for Windows
+          </a>
+          <a class="btn ghost" href="#install">How to install</a>
+        </div>
+        <p class="meta">Version <b>1.11.3-myidm.1</b> · Installer 74 MB · 64-bit · <a href="#downloads">Portable zip &amp; checksums</a></p>
+      </div>
+
+      <div class="mock" aria-label="MyIDM main window (illustration)">
+        <div class="mock-bar"><img src="/assets/mark.svg" alt="" width="14" height="14"><span>MyIDM</span><i></i><i></i><i></i></div>
+        <div class="mock-body">
+          <div class="mock-side">
+            <b>All</b><span>Compressed</span><span>Programs</span><span>Videos</span><span>Music</span><span>Documents</span>
+          </div>
+          <div class="mock-list">
+            <div class="row"><span class="ic zip"></span><span class="nm">ubuntu-24.04-desktop-amd64.iso</span><span class="sp">12.4 MB/s</span>
+              <div class="bar"><div class="seg" style="--w:100%"></div><div class="seg" style="--w:86%"></div><div class="seg" style="--w:92%"></div><div class="seg" style="--w:71%"></div><div class="seg" style="--w:95%"></div><div class="seg" style="--w:64%"></div><div class="seg" style="--w:88%"></div><div class="seg" style="--w:79%"></div></div></div>
+            <div class="row"><span class="ic vid"></span><span class="nm">conference-keynote-1080p.mp4</span><span class="sp">HLS · 6.1 MB/s</span>
+              <div class="bar"><div class="seg one" style="--w:58%"></div></div></div>
+            <div class="row"><span class="ic tor"></span><span class="nm">debian-13-netinst.iso.torrent</span><span class="sp">48 peers</span>
+              <div class="bar"><div class="seg one" style="--w:34%"></div></div></div>
+            <div class="row done"><span class="ic doc"></span><span class="nm">annual-report.pdf</span><span class="sp">Finished · SHA-256 ✓</span></div>
+            <div class="row done"><span class="ic zip"></span><span class="nm">project-assets.zip</span><span class="sp">Extracted</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="strip">
+    <div class="wrap strip-in">
+      <div><b>Up to 256</b><span>connections per file</span></div>
+      <div><b>Crash-safe</b><span>resume after power loss</span></div>
+      <div><b>Chrome &amp; Edge</b><span>catch every download</span></div>
+      <div><b>0 ads</b><span>no tracking, no account</span></div>
+    </div>
+  </section>
+
+  <section id="features" class="sec">
+    <div class="wrap">
+      <h2>Everything a download manager should do</h2>
+      <p class="sub">Built on the open-source AB Download Manager engine, with a lot more on top.</p>
+      <div class="grid">
+        <article><h3>Multi-connection engine</h3><p>Files are split into parts that download in parallel and re-split on the fly when a part finishes early — like IDM. Default 8 connections, up to 256.</p></article>
+        <article><h3>Resume that really works</h3><p>Progress is saved every second and checked against the server (size, ETag). Network drops are retried automatically; dead links fail fast.</p></article>
+        <article><h3>Browser integration</h3><p>The Chrome / Edge extension hands downloads to MyIDM, adds “Download with MyIDM” and “download all links” menus, and never loses a file when the app is closed.</p></article>
+        <article><h3>Video grabber</h3><p>Detects HLS (m3u8) and DASH (mpd) streams in the page, lets you pick quality and audio, decrypts AES-128 and merges with FFmpeg. DRM-protected video is not supported.</p></article>
+        <article><h3>yt-dlp built in</h3><p>Video pages from popular sites open as a yt-dlp download with quality or audio-only choice. MyIDM installs and updates yt-dlp for you.</p></article>
+        <article><h3>Torrents &amp; magnet links</h3><p>Magnet links and .torrent files with file selection, seeding limits and extra trackers, powered by aria2. Can open magnet links from Windows.</p></article>
+        <article><h3>Queues &amp; scheduler</h3><p>Queues with max parallel downloads, start/stop times by day, and “when done”: shut down, sleep, hibernate or exit.</p></article>
+        <article><h3>Speed limiter &amp; categories</h3><p>Global and per-download limits. Files are sorted into folders by type or by website, automatically.</p></article>
+        <article><h3>Checksums &amp; mirrors</h3><p>Paste an MD5 / SHA-1 / SHA-256 / SHA-512 and it is checked when the download ends. Add mirror links and parts spread over all of them.</p></article>
+        <article><h3>Refresh expired links</h3><p>Link expired mid-download? “Refresh Link” opens the page and the next browser download of the same file continues where it stopped.</p></article>
+        <article><h3>After download</h3><p>Extract archives (zip, 7z, rar, tar), convert media to MP3 / M4A / MP4 with FFmpeg, run your own command, or open the folder.</p></article>
+        <article><h3>Phone control</h3><p>Scan a QR code and manage downloads from your phone on the same Wi-Fi: add links, pause, resume, queues and speed limit.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="install" class="sec alt">
+    <div class="wrap">
+      <h2>Install in a minute</h2>
+      <ol class="steps">
+        <li><b>Download</b> the installer: <a href="https://github.com/kanharaghuwanshi/myidm/releases/download/v1.11.3-myidm.1/MyIDM_1.11.3-myidm.1_windows_x64.exe">MyIDM_1.11.3-myidm.1_windows_x64.exe</a>.</li>
+        <li><b>Run it.</b> Windows SmartScreen may say “Windows protected your PC” because the installer is not code-signed yet:
+          click <i>More info</i> → <i>Run anyway</i>.</li>
+        <li><b>Next → I Agree → Install → Finish.</b> MyIDM installs for your user only (no admin rights) into
+          <code>%LOCALAPPDATA%\MyIDM</code> and adds Start menu and desktop shortcuts.</li>
+        <li><b>Add the browser extension</b> (below) so downloads from Chrome / Edge go to MyIDM.</li>
+      </ol>
+      <p class="note">Coming from AB Download Manager? On its first start MyIDM copies your downloads list and settings from
+        <code>.abdm</code> into its own folder <code>.myidm</code>; AB keeps working with its own data. Run only one of the two at a time.</p>
+    </div>
+  </section>
+
+  <section id="extension" class="sec">
+    <div class="wrap two">
+      <div>
+        <h2>Browser extension (Chrome &amp; Edge)</h2>
+        <p>The extension ships inside MyIDM, so there is nothing else to download.</p>
+        <ol class="steps">
+          <li>Start menu → <b>MyIDM</b> → <b>Browser Extension Folder</b>.</li>
+          <li>Open <code>chrome://extensions</code> (Edge: <code>edge://extensions</code>) and turn on <b>Developer mode</b>.</li>
+          <li>Click <b>Load unpacked</b> and choose the <code>chrome</code> folder.</li>
+          <li>If you also have the store extension “AB Download Manager Browser Integration”, turn it off so only one catches downloads.</li>
+        </ol>
+        <p class="note">The extension id is <code>aodbldaikfcepegiaknmifjeflkemjbo</code>. After installing a new MyIDM version, press the
+          reload icon on the extension’s card.</p>
+      </div>
+      <div class="ext-card">
+        <img src="/assets/logo.svg" alt="" width="56" height="56">
+        <div><b>MyIDM Browser Integration</b><span>Developer mode · Unpacked</span><code>ID: aodbldaikfcepegiaknmifjeflkemjbo</code></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="downloads" class="sec alt">
+    <div class="wrap">
+      <h2>Downloads</h2>
+      <div class="table">
+        <div class="tr th"><span>File</span><span>Size</span><span>SHA-256</span></div>
+        <div class="tr"><a href="https://github.com/kanharaghuwanshi/myidm/releases/download/v1.11.3-myidm.1/MyIDM_1.11.3-myidm.1_windows_x64.exe">Installer (.exe)</a><span>73.7 MB</span><code>a5c2ec1387c9262062270d42b808cc00175b85f363f8850df50a062e2b4a1a27</code></div>
+        <div class="tr"><a href="https://github.com/kanharaghuwanshi/myidm/releases/download/v1.11.3-myidm.1/MyIDM_1.11.3-myidm.1_windows_x64.zip">Portable (.zip)</a><span>85.5 MB</span><code>afc7f5ca99fc4e417b699a1a192b6f8e87292f70ebfbd36fa0716b56bcc91da8</code></div>
+      </div>
+      <p class="note">Check a file in PowerShell: <code>Get-FileHash .\MyIDM_1.11.3-myidm.1_windows_x64.exe</code>.
+        Requirements: Windows 10 or 11, 64-bit, ~250 MB disk. Older and newer versions: <a href="https://github.com/kanharaghuwanshi/myidm/releases">all releases</a>.
+        Portable: unzip anywhere and run <code>MyIDM.exe</code>.</p>
+    </div>
+  </section>
+
+  <section id="faq" class="sec">
+    <div class="wrap">
+      <h2>FAQ</h2>
+      <details><summary>Is MyIDM free?</summary><p>Yes. No ads, no account, no tracking. It is open source under the Apache 2.0 licence.</p></details>
+      <details><summary>How is it related to AB Download Manager?</summary><p>MyIDM is a fork of <a href="https://github.com/amir1376/ab-download-manager">AB Download Manager</a> by AmirHossein Abdolmotallebi. It keeps AB’s engine and adds a video grabber (HLS/DASH), yt-dlp, torrents, mirrors, link refresh, checksums, post-download actions, phone control, a hardened engine and a reworked browser extension. MyIDM is not made or endorsed by the AB team.</p></details>
+      <details><summary>Does it update itself?</summary><p>Not yet: the built-in updater is off so it can never replace MyIDM with a different app. Download new versions here; installing over the old one keeps your list and settings.</p></details>
+      <details><summary>Can it download protected (DRM) videos?</summary><p>No. MyIDM detects DRM and reports it as not supported. It downloads normal streams and files only.</p></details>
+      <details><summary>Where is my data?</summary><p>Settings and the downloads list are in <code>%USERPROFILE%\.myidm</code>; files go to <code>Downloads\ABDM</code> by default (changeable per category).</p></details>
+      <details><summary>How do I uninstall?</summary><p>Settings → Apps → MyIDM → Uninstall, or Start menu. Tick “Remove User Data” if you also want <code>.myidm</code> deleted.</p></details>
+      <details><summary>Firefox or macOS / Linux?</summary><p>MyIDM is tested on Windows 11 with Chrome and Edge. Other platforms are not released yet.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="brand"><img src="/assets/logo.svg" alt="" width="24" height="24"> MyIDM</div>
+    <p>Free and open source (Apache 2.0). Based on AB Download Manager. Source:
+      <a href="https://github.com/kanharaghuwanshi/ab-download-manager">app</a> ·
+      <a href="https://github.com/kanharaghuwanshi/ab-download-manager-browser-integration">extension</a> ·
+      <a href="https://github.com/kanharaghuwanshi/myidm">releases &amp; website</a></p>
+  </div>
+</footer>
+</body>
+</html>
