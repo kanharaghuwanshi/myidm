@@ -1,0 +1,53 @@
+<!-- {"title": "FAQ – MyIDM", "description": "Frequently asked questions about MyIDM for Windows and Android.", "nav": "faq"} -->
+  <section class="page-head">
+    <div class="container narrow-col">
+      <h1>Frequently asked questions</h1>
+    </div>
+  </section>
+
+  <section class="section first">
+    <div class="container narrow-col">
+      <h2 class="h3-size faq-group">General</h2>
+      <details><summary>Is MyIDM free?</summary>
+        <p>Yes. It is open source under the Apache License 2.0. There are no ads, no account and no tracking.</p></details>
+      <details><summary>How is it related to AB Download Manager?</summary>
+        <p>MyIDM is a fork of <a href="https://github.com/amir1376/ab-download-manager">AB Download Manager</a> by
+          AmirHossein Abdolmotallebi. It uses the same download engine and adds the features listed on the
+          <a href="/features">features page</a>. MyIDM is not made or endorsed by the AB Download Manager team.</p></details>
+      <details><summary>Does it update itself?</summary>
+        <p>Not yet. Download new versions from the <a href="/download">download page</a> and install them over the old one;
+          your list and settings are kept.</p></details>
+      <details><summary>Can it download protected (DRM) video?</summary>
+        <p>No. MyIDM recognises DRM-protected streams and tells you they are not supported.</p></details>
+
+      <h2 class="h3-size faq-group">Windows</h2>
+      <details><summary>Why does Windows warn me about the installer?</summary>
+        <p>The installer is not signed with a code-signing certificate yet. You can compare the file with its SHA-256 checksum
+          on the download page before running it.</p></details>
+      <details><summary>Where are my settings and files?</summary>
+        <p>Settings and the downloads list are in <code>%USERPROFILE%\.myidm</code>. Files are saved to
+          <code>Downloads\ABDM</code> by default; you can change the folder for each category.</p></details>
+      <details><summary>Can I use it together with AB Download Manager?</summary>
+        <p>Both can be installed, but only one can run at a time, because they use the same connection to the browser.</p></details>
+      <details><summary>How do I uninstall it?</summary>
+        <p>Open Windows Settings → Apps → Installed apps → MyIDM → Uninstall. Select “Remove User Data” if you also want your
+          settings and list deleted.</p></details>
+
+      <h2 class="h3-size faq-group">Android</h2>
+      <details><summary>Why isn’t it on Google Play?</summary>
+        <p>It may come later. For now the APK is installed directly; it is signed with the same key for every release, so
+          updates install over the old version.</p></details>
+      <details><summary>Why are some features missing on Android?</summary>
+        <p>yt-dlp, torrents and converting files use helper programs that only run on Windows, and Android browsers don’t support
+          the extension. See the <a href="/features">comparison</a>.</p></details>
+      <details><summary>Downloads stop when the screen is off. What can I do?</summary>
+        <p>Allow MyIDM to run in the background: Settings → Apps → MyIDM → Battery → Unrestricted (names differ by phone).</p></details>
+
+      <h2 class="h3-size faq-group">Browser extension</h2>
+      <details><summary>Why do I need developer mode?</summary>
+        <p>The extension is not in the Chrome Web Store or Edge Add-ons yet. Chrome and Edge only install extensions from outside
+          their stores in developer mode.</p></details>
+      <details><summary>Is there a version for Firefox?</summary>
+        <p>Not at the moment. MyIDM is tested with Chrome and Edge.</p></details>
+    </div>
+  </section>

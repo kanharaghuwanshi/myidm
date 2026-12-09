@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Features – MyIDM</title>
+  <meta name="description" content="What MyIDM can do on Windows and Android: multi-connection downloads, resume, browser integration, video streams, yt-dlp, torrents, scheduler and more.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="canonical" href="https://myidm.vercel.app/features">
+  <meta property="og:title" content="Features – MyIDM">
+  <meta property="og:description" content="What MyIDM can do on Windows and Android: multi-connection downloads, resume, browser integration, video streams, yt-dlp, torrents, scheduler and more.">
+  <meta property="og:image" content="https://myidm.vercel.app/assets/og.png">
+  <meta property="og:url" content="https://myidm.vercel.app/features">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <script>
+    // apply the saved or system theme before the first paint
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (t !== "light" && t !== "dark") t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="header">
+  <div class="container header-row">
+    <a class="logo" href="/"><img src="/assets/logo.svg" alt="" width="28" height="28"><span>MyIDM</span></a>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="/features" aria-current="page">Features</a>
+      <a href="/download">Download</a>
+      <a href="/android">Android</a>
+      <a href="/extension">Browser extension</a>
+      <a href="/changelog">Release notes</a>
+      <a href="/faq">FAQ</a>
+    </nav>
+    <div class="header-actions">
+      <a class="icon-btn" href="https://github.com/kanharaghuwanshi/myidm" aria-label="MyIDM on GitHub" title="GitHub">
+        <svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+      </a>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme" title="Switch theme">
+        <svg class="sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-label="Menu" aria-controls="site-nav" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section class="page-head">
+    <div class="container">
+      <h1>Features</h1>
+      <p class="section-intro">Everything MyIDM does, and where it is available.</p>
+    </div>
+  </section>
+
+  <section class="section first">
+    <div class="container">
+      <div class="feature">
+        <div class="feature-text">
+          <h2>Faster downloads with several connections</h2>
+          <p>MyIDM splits a file into parts and downloads them in parallel. When one part finishes early, it takes over work
+            from a slower one, so all connections stay busy until the end. Eight connections by default, up to 256.</p>
+          <ul class="checks">
+            <li>Progress is saved every second; a crash or power cut loses almost nothing.</li>
+            <li>Before resuming, the server is asked whether the file is still the same (size and ETag).</li>
+            <li>Lost network? Downloads wait and continue on their own. Dead links stop right away.</li>
+          </ul>
+        </div>
+        <figure class="feature-shot narrow">
+          <img class="only-light" src="/assets/screens/progress-light.webp" width="562" height="528" alt="Download window showing a file split into eight parts" loading="lazy">
+          <img class="only-dark" src="/assets/screens/progress-dark.webp" width="562" height="528" alt="Download window showing a file split into eight parts" loading="lazy">
+        </figure>
+      </div>
+
+      <div class="feature reverse">
+        <div class="feature-text">
+          <h2>Let it handle what comes after</h2>
+          <p>Choose what happens when a download is done: extract the archive, convert a video or song with FFmpeg, run your
+            own command, or open the folder. Set it once for everything, or differently per category. (Windows)</p>
+          <ul class="checks">
+            <li>Archives: zip, 7z, rar and tar, with 7-Zip or the tar built into Windows.</li>
+            <li>Media: MP3, M4A or MP4 (H.264/AAC); the original file is kept.</li>
+            <li>Checksums (MD5, SHA-1, SHA-256, SHA-512) are verified before any action runs.</li>
+          </ul>
+        </div>
+        <figure class="feature-shot">
+          <img class="only-light" src="/assets/screens/settings-light.webp" width="1225" height="750" alt="Settings, After Download page" loading="lazy">
+          <img class="only-dark" src="/assets/screens/settings-dark.webp" width="1225" height="750" alt="Settings, After Download page" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container">
+      <h2>Windows and Android compared</h2>
+      <p class="section-intro">Android apps can't run the helper programs (yt-dlp, aria2, FFmpeg, 7-Zip) that some Windows features use,
+        and browsers on Android don't support extensions like the one for Chrome and Edge.</p>
+      <div class="table-wrap">
+        <table class="compare">
+          <thead><tr><th>Feature</th><th>Windows</th><th>Android</th></tr></thead>
+          <tbody>
+            <tr><td>Several connections per file, pause and resume</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+            <tr><td>Resume after a crash, automatic retry on network loss</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+            <tr><td>Queues, scheduler, speed limit, categories</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+            <tr><td>Batch download from a link pattern, per-site settings</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+            <tr><td>HLS (.m3u8) and DASH (.mpd) video</td><td class="yes">Yes</td><td class="part">Streams with video and audio together</td></tr>
+            <tr><td>Checksum check</td><td class="yes">Automatic after download</td><td class="part">By hand</td></tr>
+            <tr><td>Catch downloads from the browser</td><td class="yes">Chrome and Edge extension</td><td class="part">Built-in browser, share a link to MyIDM</td></tr>
+            <tr><td>Video sites with yt-dlp</td><td class="yes">Yes</td><td class="no">No</td></tr>
+            <tr><td>Torrents and magnet links</td><td class="yes">Yes</td><td class="no">No</td></tr>
+            <tr><td>Extract, convert or run a command after download</td><td class="yes">Yes</td><td class="no">No</td></tr>
+            <tr><td>Refresh an expired link from the browser</td><td class="yes">Yes</td><td class="no">No</td></tr>
+            <tr><td>Control from your phone over Wi-Fi</td><td class="yes">Yes</td><td class="no">No</td></tr>
+            <tr><td>Shut down or sleep when a queue is done</td><td class="yes">Yes</td><td class="no">No</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>More on Windows</h2>
+      <div class="feature-list">
+        <div>
+          <h3>Chrome and Edge integration</h3>
+          <p>The extension hands downloads to MyIDM and adds “Download with MyIDM” and “Download all links” to the right-click menu.
+            If the app is closed, the browser keeps the download, so nothing is lost.</p>
+        </div>
+        <div>
+          <h3>Streaming video</h3>
+          <p>Finds HLS (.m3u8) and DASH (.mpd) streams on a page. Pick the quality and audio track; MyIDM joins the result into
+            an MP4. DRM-protected video is not supported.</p>
+        </div>
+        <div>
+          <h3>Video sites with yt-dlp</h3>
+          <p>Links to well-known video sites are downloaded with yt-dlp, in the quality you choose or as audio only.
+            MyIDM installs and updates yt-dlp itself.</p>
+        </div>
+        <div>
+          <h3>Torrents and magnet links</h3>
+          <p>Choose which files to download, set seeding limits, and open magnet links straight from the browser.
+            Uses aria2 in the background.</p>
+        </div>
+        <div>
+          <h3>Queues and scheduler</h3>
+          <p>Limit how many files download at once, start and stop queues at set times on chosen days, and shut down, sleep
+            or close the app when everything is done.</p>
+        </div>
+        <div>
+          <h3>Mirrors and expired links</h3>
+          <p>Add mirror links and the parts are spread over all of them. If a link expires, “Refresh Link” picks up the new one
+            from the browser and continues.</p>
+        </div>
+        <div>
+          <h3>Control from your phone</h3>
+          <p>Scan a QR code in Settings to open MyIDM on your phone over Wi-Fi: add links, pause or resume, start queues and
+            change the speed limit. Only devices on your local network can connect.</p>
+        </div>
+        <div>
+          <h3>Speed limit and categories</h3>
+          <p>Limit the speed for all downloads or a single one. Files go into folders by type or by the site they come from.</p>
+        </div>
+        <div>
+          <h3>Light and dark themes</h3>
+          <p>Follows your Windows theme or one of several built-in themes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="logo" href="/"><img src="/assets/logo.svg" alt="" width="24" height="24"><span>MyIDM</span></a>
+      <p class="muted">Free download manager for Windows and Android.<br>Based on AB Download Manager.</p>
+    </div>
+    <div>
+      <h4>Product</h4>
+      <a href="/features">Features</a>
+      <a href="/download">Download</a>
+      <a href="/android">Android</a>
+      <a href="/extension">Browser extension</a>
+    </div>
+    <div>
+      <h4>Resources</h4>
+      <a href="/changelog">Release notes</a>
+      <a href="/faq">FAQ</a>
+      <a href="/privacy">Privacy</a>
+      <a href="https://github.com/kanharaghuwanshi/myidm/issues">Report a problem</a>
+    </div>
+    <div>
+      <h4>Source code</h4>
+      <a href="https://github.com/kanharaghuwanshi/ab-download-manager">App (Windows and Android)</a>
+      <a href="https://github.com/kanharaghuwanshi/ab-download-manager-browser-integration">Browser extension</a>
+      <a href="https://github.com/kanharaghuwanshi/myidm">Website and releases</a>
+      <a href="https://github.com/kanharaghuwanshi/myidm/blob/main/LICENSE">Licence (Apache 2.0)</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("theme-toggle").addEventListener("click", function () {
+    var next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+    document.documentElement.dataset.theme = next;
+    localStorage.setItem("theme", next);
+  });
+  document.getElementById("menu-toggle").addEventListener("click", function () {
+    var nav = document.getElementById("site-nav");
+    var open = nav.classList.toggle("open");
+    this.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+</script>
+</body>
+</html>

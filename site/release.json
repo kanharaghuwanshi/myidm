@@ -1,0 +1,18 @@
+{
+  "version": "1.11.3-myidm.2",
+  "date": "December 9, 2026",
+  "ext_version": "1.5.2",
+  "cert_sha": "4B:7F:5A:78:31:18:15:F1:F5:E1:CA:1F:E1:3B:F0:CB:73:49:0C:02:73:66:1E:D7:1C:AF:08:29:1E:51:99:A4",
+  "win_exe": "MyIDM_1.11.3-myidm.2_windows_x64.exe",
+  "win_exe_size": "73.7 MB",
+  "win_exe_sha": "94d172bc711fdc4cc37e720b3d7f02d6437031587c77519c12deb9a2991c0e9b",
+  "win_zip": "MyIDM_1.11.3-myidm.2_windows_x64.zip",
+  "win_zip_size": "85.5 MB",
+  "win_zip_sha": "06d2489e71255e1bdefaf39200fa2614a5d1f0de797c0b952b25a8093bf0c015",
+  "apk": "MyIDM_1.11.3-myidm.2_android_universal.apk",
+  "apk_size": "12.8 MB",
+  "apk_sha": "b352fe17f078c0b7da9c8b18a91e3d118ab35f0474bfcaf498e4aca99b46d9c6",
+  "ext_zip": "MyIDM-Browser-Integration-1.5.2-chrome.zip",
+  "ext_size": "201 KB",
+  "ext_sha": "d37182a967fe210c6608aaab63439578c06aa6636f331a1175aec2412a60e5c5"
+}

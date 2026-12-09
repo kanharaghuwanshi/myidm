@@ -1,0 +1,124 @@
+<!-- {"title": "Features – MyIDM", "description": "What MyIDM can do on Windows and Android: multi-connection downloads, resume, browser integration, video streams, yt-dlp, torrents, scheduler and more.", "nav": "features"} -->
+  <section class="page-head">
+    <div class="container">
+      <h1>Features</h1>
+      <p class="section-intro">Everything MyIDM does, and where it is available.</p>
+    </div>
+  </section>
+
+  <section class="section first">
+    <div class="container">
+      <div class="feature">
+        <div class="feature-text">
+          <h2>Faster downloads with several connections</h2>
+          <p>MyIDM splits a file into parts and downloads them in parallel. When one part finishes early, it takes over work
+            from a slower one, so all connections stay busy until the end. Eight connections by default, up to 256.</p>
+          <ul class="checks">
+            <li>Progress is saved every second; a crash or power cut loses almost nothing.</li>
+            <li>Before resuming, the server is asked whether the file is still the same (size and ETag).</li>
+            <li>Lost network? Downloads wait and continue on their own. Dead links stop right away.</li>
+          </ul>
+        </div>
+        <figure class="feature-shot narrow">
+          <img class="only-light" src="/assets/screens/progress-light.webp" width="562" height="528" alt="Download window showing a file split into eight parts" loading="lazy">
+          <img class="only-dark" src="/assets/screens/progress-dark.webp" width="562" height="528" alt="Download window showing a file split into eight parts" loading="lazy">
+        </figure>
+      </div>
+
+      <div class="feature reverse">
+        <div class="feature-text">
+          <h2>Let it handle what comes after</h2>
+          <p>Choose what happens when a download is done: extract the archive, convert a video or song with FFmpeg, run your
+            own command, or open the folder. Set it once for everything, or differently per category. (Windows)</p>
+          <ul class="checks">
+            <li>Archives: zip, 7z, rar and tar, with 7-Zip or the tar built into Windows.</li>
+            <li>Media: MP3, M4A or MP4 (H.264/AAC); the original file is kept.</li>
+            <li>Checksums (MD5, SHA-1, SHA-256, SHA-512) are verified before any action runs.</li>
+          </ul>
+        </div>
+        <figure class="feature-shot">
+          <img class="only-light" src="/assets/screens/settings-light.webp" width="1225" height="750" alt="Settings, After Download page" loading="lazy">
+          <img class="only-dark" src="/assets/screens/settings-dark.webp" width="1225" height="750" alt="Settings, After Download page" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container">
+      <h2>Windows and Android compared</h2>
+      <p class="section-intro">Android apps can't run the helper programs (yt-dlp, aria2, FFmpeg, 7-Zip) that some Windows features use,
+        and browsers on Android don't support extensions like the one for Chrome and Edge.</p>
+      <div class="table-wrap">
+        <table class="compare">
+          <thead><tr><th>Feature</th><th>Windows</th><th>Android</th></tr></thead>
+          <tbody>
+            <tr><td>Several connections per file, pause and resume</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+            <tr><td>Resume after a crash, automatic retry on network loss</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+            <tr><td>Queues, scheduler, speed limit, categories</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+            <tr><td>Batch download from a link pattern, per-site settings</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+            <tr><td>HLS (.m3u8) and DASH (.mpd) video</td><td class="yes">Yes</td><td class="part">Streams with video and audio together</td></tr>
+            <tr><td>Checksum check</td><td class="yes">Automatic after download</td><td class="part">By hand</td></tr>
+            <tr><td>Catch downloads from the browser</td><td class="yes">Chrome and Edge extension</td><td class="part">Built-in browser, share a link to MyIDM</td></tr>
+            <tr><td>Video sites with yt-dlp</td><td class="yes">Yes</td><td class="no">No</td></tr>
+            <tr><td>Torrents and magnet links</td><td class="yes">Yes</td><td class="no">No</td></tr>
+            <tr><td>Extract, convert or run a command after download</td><td class="yes">Yes</td><td class="no">No</td></tr>
+            <tr><td>Refresh an expired link from the browser</td><td class="yes">Yes</td><td class="no">No</td></tr>
+            <tr><td>Control from your phone over Wi-Fi</td><td class="yes">Yes</td><td class="no">No</td></tr>
+            <tr><td>Shut down or sleep when a queue is done</td><td class="yes">Yes</td><td class="no">No</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>More on Windows</h2>
+      <div class="feature-list">
+        <div>
+          <h3>Chrome and Edge integration</h3>
+          <p>The extension hands downloads to MyIDM and adds “Download with MyIDM” and “Download all links” to the right-click menu.
+            If the app is closed, the browser keeps the download, so nothing is lost.</p>
+        </div>
+        <div>
+          <h3>Streaming video</h3>
+          <p>Finds HLS (.m3u8) and DASH (.mpd) streams on a page. Pick the quality and audio track; MyIDM joins the result into
+            an MP4. DRM-protected video is not supported.</p>
+        </div>
+        <div>
+          <h3>Video sites with yt-dlp</h3>
+          <p>Links to well-known video sites are downloaded with yt-dlp, in the quality you choose or as audio only.
+            MyIDM installs and updates yt-dlp itself.</p>
+        </div>
+        <div>
+          <h3>Torrents and magnet links</h3>
+          <p>Choose which files to download, set seeding limits, and open magnet links straight from the browser.
+            Uses aria2 in the background.</p>
+        </div>
+        <div>
+          <h3>Queues and scheduler</h3>
+          <p>Limit how many files download at once, start and stop queues at set times on chosen days, and shut down, sleep
+            or close the app when everything is done.</p>
+        </div>
+        <div>
+          <h3>Mirrors and expired links</h3>
+          <p>Add mirror links and the parts are spread over all of them. If a link expires, “Refresh Link” picks up the new one
+            from the browser and continues.</p>
+        </div>
+        <div>
+          <h3>Control from your phone</h3>
+          <p>Scan a QR code in Settings to open MyIDM on your phone over Wi-Fi: add links, pause or resume, start queues and
+            change the speed limit. Only devices on your local network can connect.</p>
+        </div>
+        <div>
+          <h3>Speed limit and categories</h3>
+          <p>Limit the speed for all downloads or a single one. Files go into folders by type or by the site they come from.</p>
+        </div>
+        <div>
+          <h3>Light and dark themes</h3>
+          <p>Follows your Windows theme or one of several built-in themes.</p>
+        </div>
+      </div>
+    </div>
+  </section>

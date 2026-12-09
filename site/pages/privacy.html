@@ -1,0 +1,41 @@
+<!-- {"title": "Privacy – MyIDM", "description": "MyIDM privacy policy for the app, the browser extension and this website.", "nav": ""} -->
+  <section class="page-head">
+    <div class="container narrow-col">
+      <h1>Privacy</h1>
+      <p class="section-intro">Last updated {{date}}.</p>
+    </div>
+  </section>
+
+  <section class="section first">
+    <div class="container narrow-col prose">
+      <h2 class="h3-size">The short version</h2>
+      <p>MyIDM does not collect personal data. There are no accounts, no analytics and no ads in the app or the extension.</p>
+
+      <h2 class="h3-size">The MyIDM app (Windows and Android)</h2>
+      <ul>
+        <li>Connects only to the servers of the files you download, and to the services you choose to use (for example a
+          proxy, a torrent tracker, or the sites yt-dlp downloads from).</li>
+        <li>On Windows it downloads helper tools when you first need them (yt-dlp from its GitHub releases, aria2 from its
+          GitHub releases) and checks their SHA-256.</li>
+        <li>Your downloads list and settings stay on your device (<code>%USERPROFILE%\.myidm</code> on Windows, the app’s
+          private storage on Android).</li>
+        <li>Phone access on Windows is off by default. When you turn it on, only devices on your local network with the
+          pairing token can connect.</li>
+      </ul>
+
+      <h2 class="h3-size">The browser extension</h2>
+      <ul>
+        <li>Sends the links you download, with the cookies and headers needed to download them, to the MyIDM app on your own
+          computer (127.0.0.1) only.</li>
+        <li>Stores its settings in the browser. It does not send data to any other server and does not track the pages you visit.</li>
+      </ul>
+
+      <h2 class="h3-size">This website</h2>
+      <p>The website is hosted on Vercel. It sets no cookies; your theme choice is kept in your browser’s local storage.
+        Vercel may keep standard server logs (such as IP addresses) as described in its own privacy policy. Download links
+        go to GitHub, where GitHub’s privacy policy applies.</p>
+
+      <h2 class="h3-size">Contact</h2>
+      <p>Questions: open an issue on <a href="https://github.com/kanharaghuwanshi/myidm/issues">GitHub</a>.</p>
+    </div>
+  </section>

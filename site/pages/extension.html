@@ -1,0 +1,53 @@
+<!-- {"title": "Browser extension – MyIDM", "description": "Add the MyIDM extension to Chrome or Microsoft Edge so your downloads go to MyIDM for Windows.", "nav": "extension"} -->
+  <section class="page-head">
+    <div class="container">
+      <h1>Browser extension</h1>
+      <p class="section-intro">MyIDM Browser Integration sends downloads from Chrome and Microsoft Edge to MyIDM for Windows.</p>
+      <div class="hero-actions left">
+        <a class="btn btn-primary" href="{{ext_zip_url}}">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 19h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Download extension (zip)
+        </a>
+        <span class="muted small">Version {{ext_version}} · {{ext_size}} · Also included in the Windows app</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section first">
+    <div class="container two-col">
+      <div>
+        <h2>Add it to your browser</h2>
+        <p class="muted">The extension is not in the Chrome Web Store or Edge Add-ons yet, so it is added in developer mode.
+          This takes a minute and only has to be done once.</p>
+        <ol class="steps">
+          <li>Get the extension folder: in Windows, open the Start menu and choose <em>MyIDM → Browser Extension Folder</em>,
+            or download the zip above and unzip it.</li>
+          <li>In the browser, go to <code>chrome://extensions</code> (Edge: <code>edge://extensions</code>).</li>
+          <li>Turn on <em>Developer mode</em>.</li>
+          <li>Click <em>Load unpacked</em> and select the <code>chrome</code> folder (or the unzipped folder).</li>
+          <li>If you also use the store extension “AB Download Manager Browser Integration”, turn it off, so only one
+            extension takes over downloads.</li>
+        </ol>
+        <p class="muted">Keep the folder where it is: the browser loads the extension from it. After installing a new version of
+          MyIDM, click the reload button on the extension’s card.</p>
+      </div>
+      <figure class="feature-shot narrow">
+        <img src="/assets/screens/extension-popup.webp" width="494" height="690" alt="The MyIDM extension popup, connected to the app" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container narrow-col">
+      <h2>What it does</h2>
+      <ul class="checks">
+        <li>Takes over downloads from the browser. You choose the file types, a minimum size and sites to skip.</li>
+        <li>Adds “Download with MyIDM”, “Download selected links” and “Download all links on this page” to the right-click menu.</li>
+        <li>Finds HLS and DASH video streams on a page and offers them to MyIDM.</li>
+        <li>“Download video on this page” for well-known video sites (yt-dlp inside MyIDM).</li>
+        <li>If MyIDM is not running, the browser keeps the download, so nothing is lost.</li>
+      </ul>
+      <p class="muted">The extension talks only to the MyIDM app on your own computer. See <a href="/privacy">Privacy</a>.
+        Extension ID: <code>aodbldaikfcepegiaknmifjeflkemjbo</code>.</p>
+    </div>
+  </section>

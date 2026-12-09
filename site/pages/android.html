@@ -1,0 +1,69 @@
+<!-- {"title": "MyIDM for Android", "description": "MyIDM for Android: multi-connection downloads with resume, a built-in browser, link sharing, queues and video streams. Free APK for Android 8.0 and newer.", "nav": "android"} -->
+  <section class="page-head">
+    <div class="container">
+      <h1>MyIDM for Android</h1>
+      <p class="section-intro">The MyIDM download engine on your phone. Free, no ads, Android 8.0 or newer.</p>
+      <div class="hero-actions left">
+        <a class="btn btn-primary" href="{{apk_url}}">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 19h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Download APK
+        </a>
+        <span class="muted small">Version {{version}} · {{apk_size}}</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section first">
+    <div class="container">
+      <h2>What you get</h2>
+      <div class="feature-list">
+        <div>
+          <h3>Several connections per file</h3>
+          <p>The same engine as on Windows: files are split into parts that download in parallel, with pause and resume.</p>
+        </div>
+        <div>
+          <h3>Keeps going</h3>
+          <p>Downloads run in the background with a notification, survive the app being closed, and continue on their own
+            after the network comes back.</p>
+        </div>
+        <div>
+          <h3>Built-in browser</h3>
+          <p>Browse to a file inside MyIDM’s own browser and the download goes straight to the app.</p>
+        </div>
+        <div>
+          <h3>Share links to MyIDM</h3>
+          <p>Use “Share” in your browser or any app and pick MyIDM, or open a download link with it.</p>
+        </div>
+        <div>
+          <h3>Video streams</h3>
+          <p>HLS (.m3u8) and DASH (.mpd) links where video and audio come in one stream. Streams with a separate audio track
+            need FFmpeg and are Windows only.</p>
+        </div>
+        <div>
+          <h3>Queues and categories</h3>
+          <p>Queues with a scheduler, a speed limit, categories that sort files into folders, batch downloads and per-site settings.</p>
+        </div>
+      </div>
+      <p class="muted">Not available on Android: yt-dlp, torrents, extracting or converting files, the browser extension and phone
+        control. See the <a href="/features">comparison</a>.</p>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container narrow-col">
+      <h2>Installing the APK</h2>
+      <ol class="steps">
+        <li>On your phone, open this page and tap <em>Download APK</em>.</li>
+        <li>Open the downloaded file. Android asks to allow installing apps from your browser or file manager: tap
+          <em>Settings</em>, turn on <em>Allow from this source</em>, and go back.</li>
+        <li>Tap <em>Install</em>. Google Play Protect may warn about an app it doesn’t know yet; choose <em>Install anyway</em>.</li>
+        <li>Open MyIDM and allow notifications and storage access when asked, so downloads can run in the background.</li>
+      </ol>
+      <p class="muted">MyIDM installs next to the AB Download Manager app if you have it; they don’t share data. Updating: install the
+        new APK over the old one.</p>
+      <h3 class="sub-title">Check the signature</h3>
+      <p class="muted">Every MyIDM APK is signed with the same key. Its certificate SHA-256 fingerprint is:</p>
+      <pre class="hashes"><code>{{cert_sha}}</code></pre>
+      <p class="muted">With the Android SDK: <code>apksigner verify --print-certs {{apk}}</code></p>
+    </div>
+  </section>

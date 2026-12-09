@@ -1,7 +1,7 @@
 <p align="center"><img src="website/assets/logo.svg" width="96" height="96" alt="MyIDM logo"></p>
 
 <h1 align="center">MyIDM</h1>
-<p align="center">Fast, free download manager for Windows — multi-connection downloads, browser capture, video grabber, torrents and phone control.</p>
+<p align="center">Free download manager for Windows and Android — multi-connection downloads, resume, browser capture, video streams, torrents.</p>
 
 <p align="center">
   <a href="https://github.com/kanharaghuwanshi/myidm/releases/latest"><b>Download the latest release</b></a> ·
@@ -10,12 +10,12 @@
 
 <p align="center"><img src="website/assets/screens/main-light.webp" width="820" alt="MyIDM main window"></p>
 
-This repository holds the **releases** (Windows installer and portable zip) and the **website** of MyIDM.
+This repository holds the **releases** (Windows installer and portable zip, Android APK, browser extension zip) and the **website** of MyIDM.
 The source code lives in two repositories:
 
 | Part | Repository |
 |---|---|
-| Desktop app (Kotlin / Compose) | [kanharaghuwanshi/ab-download-manager](https://github.com/kanharaghuwanshi/ab-download-manager) |
+| App for Windows and Android (Kotlin / Compose) | [kanharaghuwanshi/ab-download-manager](https://github.com/kanharaghuwanshi/ab-download-manager) |
 | Chrome / Edge extension | [kanharaghuwanshi/ab-download-manager-browser-integration](https://github.com/kanharaghuwanshi/ab-download-manager-browser-integration) |
 
 ## Features
@@ -40,8 +40,15 @@ The source code lives in two repositories:
 Verify a download: `Get-FileHash .\MyIDM_<version>_windows_x64.exe` and compare with `SHA256SUMS.txt` in the release.
 
 ## Website
-Static site in [`website/`](website), deployed on Vercel. No build step: `index.html`, `style.css`, `assets/`.
-Local preview: `python -m http.server 8765` inside `website/`.
+Static site, deployed on Vercel from [`website/`](website) (no build step there). Pages are generated from
+[`site/`](site): `layout.html` (header, footer, theme), `pages/*.html` and `release.json` (version, file names, sizes,
+SHA-256). After editing a page or making a release:
+
+```
+python site/build.py
+```
+
+Local preview with clean URLs (`/download` → `download.html`): any static server that does that, or open the `.html` files.
 
 ## Credits and licence
 MyIDM is a fork of [AB Download Manager](https://github.com/amir1376/ab-download-manager) by AmirHossein Abdolmotallebi and is not

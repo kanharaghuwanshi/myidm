@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MyIDM for Android</title>
+  <meta name="description" content="MyIDM for Android: multi-connection downloads with resume, a built-in browser, link sharing, queues and video streams. Free APK for Android 8.0 and newer.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="canonical" href="https://myidm.vercel.app/android">
+  <meta property="og:title" content="MyIDM for Android">
+  <meta property="og:description" content="MyIDM for Android: multi-connection downloads with resume, a built-in browser, link sharing, queues and video streams. Free APK for Android 8.0 and newer.">
+  <meta property="og:image" content="https://myidm.vercel.app/assets/og.png">
+  <meta property="og:url" content="https://myidm.vercel.app/android">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <script>
+    // apply the saved or system theme before the first paint
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (t !== "light" && t !== "dark") t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="header">
+  <div class="container header-row">
+    <a class="logo" href="/"><img src="/assets/logo.svg" alt="" width="28" height="28"><span>MyIDM</span></a>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="/features">Features</a>
+      <a href="/download">Download</a>
+      <a href="/android" aria-current="page">Android</a>
+      <a href="/extension">Browser extension</a>
+      <a href="/changelog">Release notes</a>
+      <a href="/faq">FAQ</a>
+    </nav>
+    <div class="header-actions">
+      <a class="icon-btn" href="https://github.com/kanharaghuwanshi/myidm" aria-label="MyIDM on GitHub" title="GitHub">
+        <svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+      </a>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme" title="Switch theme">
+        <svg class="sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-label="Menu" aria-controls="site-nav" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section class="page-head">
+    <div class="container">
+      <h1>MyIDM for Android</h1>
+      <p class="section-intro">The MyIDM download engine on your phone. Free, no ads, Android 8.0 or newer.</p>
+      <div class="hero-actions left">
+        <a class="btn btn-primary" href="https://github.com/kanharaghuwanshi/myidm/releases/download/v1.11.3-myidm.2/MyIDM_1.11.3-myidm.2_android_universal.apk">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 19h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Download APK
+        </a>
+        <span class="muted small">Version 1.11.3-myidm.2 · 12.8 MB</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section first">
+    <div class="container">
+      <h2>What you get</h2>
+      <div class="feature-list">
+        <div>
+          <h3>Several connections per file</h3>
+          <p>The same engine as on Windows: files are split into parts that download in parallel, with pause and resume.</p>
+        </div>
+        <div>
+          <h3>Keeps going</h3>
+          <p>Downloads run in the background with a notification, survive the app being closed, and continue on their own
+            after the network comes back.</p>
+        </div>
+        <div>
+          <h3>Built-in browser</h3>
+          <p>Browse to a file inside MyIDM’s own browser and the download goes straight to the app.</p>
+        </div>
+        <div>
+          <h3>Share links to MyIDM</h3>
+          <p>Use “Share” in your browser or any app and pick MyIDM, or open a download link with it.</p>
+        </div>
+        <div>
+          <h3>Video streams</h3>
+          <p>HLS (.m3u8) and DASH (.mpd) links where video and audio come in one stream. Streams with a separate audio track
+            need FFmpeg and are Windows only.</p>
+        </div>
+        <div>
+          <h3>Queues and categories</h3>
+          <p>Queues with a scheduler, a speed limit, categories that sort files into folders, batch downloads and per-site settings.</p>
+        </div>
+      </div>
+      <p class="muted">Not available on Android: yt-dlp, torrents, extracting or converting files, the browser extension and phone
+        control. See the <a href="/features">comparison</a>.</p>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container narrow-col">
+      <h2>Installing the APK</h2>
+      <ol class="steps">
+        <li>On your phone, open this page and tap <em>Download APK</em>.</li>
+        <li>Open the downloaded file. Android asks to allow installing apps from your browser or file manager: tap
+          <em>Settings</em>, turn on <em>Allow from this source</em>, and go back.</li>
+        <li>Tap <em>Install</em>. Google Play Protect may warn about an app it doesn’t know yet; choose <em>Install anyway</em>.</li>
+        <li>Open MyIDM and allow notifications and storage access when asked, so downloads can run in the background.</li>
+      </ol>
+      <p class="muted">MyIDM installs next to the AB Download Manager app if you have it; they don’t share data. Updating: install the
+        new APK over the old one.</p>
+      <h3 class="sub-title">Check the signature</h3>
+      <p class="muted">Every MyIDM APK is signed with the same key. Its certificate SHA-256 fingerprint is:</p>
+      <pre class="hashes"><code>4B:7F:5A:78:31:18:15:F1:F5:E1:CA:1F:E1:3B:F0:CB:73:49:0C:02:73:66:1E:D7:1C:AF:08:29:1E:51:99:A4</code></pre>
+      <p class="muted">With the Android SDK: <code>apksigner verify --print-certs MyIDM_1.11.3-myidm.2_android_universal.apk</code></p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="logo" href="/"><img src="/assets/logo.svg" alt="" width="24" height="24"><span>MyIDM</span></a>
+      <p class="muted">Free download manager for Windows and Android.<br>Based on AB Download Manager.</p>
+    </div>
+    <div>
+      <h4>Product</h4>
+      <a href="/features">Features</a>
+      <a href="/download">Download</a>
+      <a href="/android">Android</a>
+      <a href="/extension">Browser extension</a>
+    </div>
+    <div>
+      <h4>Resources</h4>
+      <a href="/changelog">Release notes</a>
+      <a href="/faq">FAQ</a>
+      <a href="/privacy">Privacy</a>
+      <a href="https://github.com/kanharaghuwanshi/myidm/issues">Report a problem</a>
+    </div>
+    <div>
+      <h4>Source code</h4>
+      <a href="https://github.com/kanharaghuwanshi/ab-download-manager">App (Windows and Android)</a>
+      <a href="https://github.com/kanharaghuwanshi/ab-download-manager-browser-integration">Browser extension</a>
+      <a href="https://github.com/kanharaghuwanshi/myidm">Website and releases</a>
+      <a href="https://github.com/kanharaghuwanshi/myidm/blob/main/LICENSE">Licence (Apache 2.0)</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("theme-toggle").addEventListener("click", function () {
+    var next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+    document.documentElement.dataset.theme = next;
+    localStorage.setItem("theme", next);
+  });
+  document.getElementById("menu-toggle").addEventListener("click", function () {
+    var nav = document.getElementById("site-nav");
+    var open = nav.classList.toggle("open");
+    this.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!-- {"title": "Release notes – MyIDM", "description": "What changed in each MyIDM release.", "nav": "changelog"} -->
+  <section class="page-head">
+    <div class="container narrow-col">
+      <h1>Release notes</h1>
+      <p class="section-intro">All releases with their files are on <a href="https://github.com/kanharaghuwanshi/myidm/releases">GitHub</a>.</p>
+    </div>
+  </section>
+
+  <section class="section first">
+    <div class="container narrow-col">
+      <article class="release">
+        <header><h2 class="h3-size">1.11.3-myidm.2</h2><time datetime="2026-12-09">December 9, 2026</time></header>
+        <ul>
+          <li>New: <a href="/android">MyIDM for Android</a> (APK, Android 8.0 or newer). Installs next to the AB Download Manager app.</li>
+          <li>New: the browser extension as a separate download (zip).</li>
+          <li>The extension’s author field now names MyIDM.</li>
+          <li>Windows app unchanged apart from the version number.</li>
+        </ul>
+      </article>
+
+      <article class="release">
+        <header><h2 class="h3-size">1.11.3-myidm.1</h2><time datetime="2026-12-09">December 9, 2026</time></header>
+        <p>First release of MyIDM, based on AB Download Manager 1.11.3.</p>
+        <ul>
+          <li>Downloads retry on their own after network loss; resume is checked against crashes and hard kills.</li>
+          <li>Browser extension included, renamed to MyIDM Browser Integration. Downloads are no longer lost when the app is closed.</li>
+          <li>New: HLS and DASH video, yt-dlp downloads, torrents and magnet links.</li>
+          <li>New: mirrors, Refresh Link, checksum verification, actions after download.</li>
+          <li>New: phone access over the local network.</li>
+          <li>Scheduler follows the clock (also after sleep) and can shut down, sleep or hibernate when a queue is done.</li>
+          <li>Own name, logo and data folder (<code>%USERPROFILE%\.myidm</code>). On first start, your AB Download Manager
+            list and settings are copied over; AB keeps its own copy.</li>
+        </ul>
+        <p class="muted">Known issues: the installer is not code-signed; MyIDM and AB Download Manager can’t run at the same
+          time on Windows; automatic updates are not available yet.</p>
+      </article>
+    </div>
+  </section>

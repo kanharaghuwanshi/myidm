@@ -1,0 +1,87 @@
+<!-- {"title": "Download MyIDM", "description": "Download MyIDM for Windows (installer or portable), Android (APK) and the Chrome/Edge extension. Version, sizes and SHA-256 checksums.", "nav": "download"} -->
+  <section class="page-head">
+    <div class="container">
+      <h1>Download MyIDM</h1>
+      <p class="section-intro">Version {{version}}, released {{date}}. Free, no account needed.</p>
+    </div>
+  </section>
+
+  <section class="section first">
+    <div class="container">
+      <h2 class="h3-size">Windows</h2>
+      <p class="muted">Windows 10 and 11, 64-bit.</p>
+      <div class="table-wrap">
+        <table class="downloads">
+          <thead><tr><th>Package</th><th>File</th><th>Size</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><strong>Installer</strong><span class="hint">Recommended. Installs for your user account, no admin rights needed.</span></td>
+              <td><a href="{{win_exe_url}}">{{win_exe}}</a></td>
+              <td>{{win_exe_size}}</td>
+            </tr>
+            <tr>
+              <td><strong>Portable</strong><span class="hint">Unzip anywhere and run MyIDM.exe.</span></td>
+              <td><a href="{{win_zip_url}}">{{win_zip}}</a></td>
+              <td>{{win_zip_size}}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="sub-title">Installing on Windows</h3>
+      <ol class="steps">
+        <li>Run the installer. It is not code-signed yet, so Windows SmartScreen may show “Windows protected your PC”.
+          Click <em>More info</em>, then <em>Run anyway</em>.</li>
+        <li>Click <em>Next</em>, accept the licence, then <em>Install</em>. MyIDM goes into <code>%LOCALAPPDATA%\MyIDM</code>
+          with Start menu and desktop shortcuts.</li>
+        <li>Add the <a href="/extension">browser extension</a> so downloads from Chrome and Edge go to MyIDM.</li>
+      </ol>
+      <p class="muted">Updating: install the new version over the old one. Your downloads list and settings are kept.</p>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container">
+      <h2 class="h3-size">Android</h2>
+      <p class="muted">Android 8.0 or newer. Not on Google Play yet; install the APK directly. <a href="/android">What works on Android →</a></p>
+      <div class="table-wrap">
+        <table class="downloads">
+          <thead><tr><th>Package</th><th>File</th><th>Size</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><strong>APK</strong><span class="hint">One file for all phones (ARM and x86).</span></td>
+              <td><a href="{{apk_url}}">{{apk}}</a></td>
+              <td>{{apk_size}}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2 class="h3-size">Browser extension</h2>
+      <p class="muted">For Chrome and Microsoft Edge on Windows. The same extension is included in the Windows app. <a href="/extension">How to add it →</a></p>
+      <div class="table-wrap">
+        <table class="downloads">
+          <thead><tr><th>Package</th><th>File</th><th>Size</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><strong>Extension (zip)</strong><span class="hint">Unzip, then use “Load unpacked”.</span></td>
+              <td><a href="{{ext_zip_url}}">{{ext_zip}}</a></td>
+              <td>{{ext_size}}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="sub-title">Checksums</h3>
+      <p class="muted">Compare a download with its SHA-256 value. In PowerShell: <code>Get-FileHash .\{{win_exe}}</code></p>
+      <pre class="hashes"><code>{{win_exe_sha}}  {{win_exe}}
+{{win_zip_sha}}  {{win_zip}}
+{{apk_sha}}  {{apk}}
+{{ext_sha}}  {{ext_zip}}</code></pre>
+      <p class="muted">Older versions: <a href="https://github.com/kanharaghuwanshi/myidm/releases">all releases on GitHub</a>.</p>
+    </div>
+  </section>

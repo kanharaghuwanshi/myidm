@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy – MyIDM</title>
+  <meta name="description" content="MyIDM privacy policy for the app, the browser extension and this website.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="canonical" href="https://myidm.vercel.app/privacy">
+  <meta property="og:title" content="Privacy – MyIDM">
+  <meta property="og:description" content="MyIDM privacy policy for the app, the browser extension and this website.">
+  <meta property="og:image" content="https://myidm.vercel.app/assets/og.png">
+  <meta property="og:url" content="https://myidm.vercel.app/privacy">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <script>
+    // apply the saved or system theme before the first paint
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (t !== "light" && t !== "dark") t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="header">
+  <div class="container header-row">
+    <a class="logo" href="/"><img src="/assets/logo.svg" alt="" width="28" height="28"><span>MyIDM</span></a>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="/features">Features</a>
+      <a href="/download">Download</a>
+      <a href="/android">Android</a>
+      <a href="/extension">Browser extension</a>
+      <a href="/changelog">Release notes</a>
+      <a href="/faq">FAQ</a>
+    </nav>
+    <div class="header-actions">
+      <a class="icon-btn" href="https://github.com/kanharaghuwanshi/myidm" aria-label="MyIDM on GitHub" title="GitHub">
+        <svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+      </a>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch theme" title="Switch theme">
+        <svg class="sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <svg class="moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      </button>
+      <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-label="Menu" aria-controls="site-nav" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section class="page-head">
+    <div class="container narrow-col">
+      <h1>Privacy</h1>
+      <p class="section-intro">Last updated December 9, 2026.</p>
+    </div>
+  </section>
+
+  <section class="section first">
+    <div class="container narrow-col prose">
+      <h2 class="h3-size">The short version</h2>
+      <p>MyIDM does not collect personal data. There are no accounts, no analytics and no ads in the app or the extension.</p>
+
+      <h2 class="h3-size">The MyIDM app (Windows and Android)</h2>
+      <ul>
+        <li>Connects only to the servers of the files you download, and to the services you choose to use (for example a
+          proxy, a torrent tracker, or the sites yt-dlp downloads from).</li>
+        <li>On Windows it downloads helper tools when you first need them (yt-dlp from its GitHub releases, aria2 from its
+          GitHub releases) and checks their SHA-256.</li>
+        <li>Your downloads list and settings stay on your device (<code>%USERPROFILE%\.myidm</code> on Windows, the app’s
+          private storage on Android).</li>
+        <li>Phone access on Windows is off by default. When you turn it on, only devices on your local network with the
+          pairing token can connect.</li>
+      </ul>
+
+      <h2 class="h3-size">The browser extension</h2>
+      <ul>
+        <li>Sends the links you download, with the cookies and headers needed to download them, to the MyIDM app on your own
+          computer (127.0.0.1) only.</li>
+        <li>Stores its settings in the browser. It does not send data to any other server and does not track the pages you visit.</li>
+      </ul>
+
+      <h2 class="h3-size">This website</h2>
+      <p>The website is hosted on Vercel. It sets no cookies; your theme choice is kept in your browser’s local storage.
+        Vercel may keep standard server logs (such as IP addresses) as described in its own privacy policy. Download links
+        go to GitHub, where GitHub’s privacy policy applies.</p>
+
+      <h2 class="h3-size">Contact</h2>
+      <p>Questions: open an issue on <a href="https://github.com/kanharaghuwanshi/myidm/issues">GitHub</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="logo" href="/"><img src="/assets/logo.svg" alt="" width="24" height="24"><span>MyIDM</span></a>
+      <p class="muted">Free download manager for Windows and Android.<br>Based on AB Download Manager.</p>
+    </div>
+    <div>
+      <h4>Product</h4>
+      <a href="/features">Features</a>
+      <a href="/download">Download</a>
+      <a href="/android">Android</a>
+      <a href="/extension">Browser extension</a>
+    </div>
+    <div>
+      <h4>Resources</h4>
+      <a href="/changelog">Release notes</a>
+      <a href="/faq">FAQ</a>
+      <a href="/privacy">Privacy</a>
+      <a href="https://github.com/kanharaghuwanshi/myidm/issues">Report a problem</a>
+    </div>
+    <div>
+      <h4>Source code</h4>
+      <a href="https://github.com/kanharaghuwanshi/ab-download-manager">App (Windows and Android)</a>
+      <a href="https://github.com/kanharaghuwanshi/ab-download-manager-browser-integration">Browser extension</a>
+      <a href="https://github.com/kanharaghuwanshi/myidm">Website and releases</a>
+      <a href="https://github.com/kanharaghuwanshi/myidm/blob/main/LICENSE">Licence (Apache 2.0)</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById("theme-toggle").addEventListener("click", function () {
+    var next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+    document.documentElement.dataset.theme = next;
+    localStorage.setItem("theme", next);
+  });
+  document.getElementById("menu-toggle").addEventListener("click", function () {
+    var nav = document.getElementById("site-nav");
+    var open = nav.classList.toggle("open");
+    this.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+</script>
+</body>
+</html>
